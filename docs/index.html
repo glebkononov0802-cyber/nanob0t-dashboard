@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дашборд каналов</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+.viz-root{color-scheme:dark;--surface-0:#111214;--surface-1:#191919;--surface-2:#232427;--line:#2e3034;
+ --text-primary:#efefef;--text-secondary:#9c9c9c;--series-1:#338ced;--series-2:#e76624;--series-3:#00a888;
+ --good:#0aac23;--bad:#eb6263;--idea:#d28e05}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface-0);color:var(--text-primary);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:16px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin-bottom:12px}
+h1{font-size:22px;margin:0}
+.muted{color:var(--text-secondary);font-size:13px}
+.tabs{display:flex;gap:6px;margin:8px 0 16px}
+.tab{background:var(--surface-2);border:1px solid var(--line);color:var(--text-primary);padding:8px 14px;border-radius:10px;cursor:pointer;font-size:14px}
+.tab.on{background:var(--series-1);border-color:var(--series-1)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
+.chip{font-size:12px;padding:4px 9px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);color:var(--text-secondary)}
+.chip.on{color:var(--text-primary);border-color:var(--series-1)}
+.chan{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.chan img{width:40px;height:40px;border-radius:50%}
+.grid{display:grid;gap:12px}
+.kpis{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.card{background:var(--surface-1);border:1px solid var(--line);border-radius:14px;padding:14px}
+.kpi .v{font-size:28px;font-weight:700;margin-top:2px}
+.kpi .d{font-size:13px;margin-top:2px}
+.up{color:var(--good)} .down{color:var(--bad)}
+.two{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));margin-top:12px}
+h2{font-size:16px;margin:0 0 10px}
+.chartbox{position:relative;height:240px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{color:var(--text-secondary);font-weight:500}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+td a{color:var(--text-primary);text-decoration:none}
+td a:hover{text-decoration:underline}
+.thumb{width:64px;height:36px;object-fit:cover;border-radius:6px;display:block}
+.tag{font-size:11px;padding:2px 6px;border-radius:6px;background:var(--surface-2);color:var(--text-secondary)}
+.ins{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.ins:last-child{border-bottom:0}
+.ins .ic{flex:0 0 auto;font-size:12px;font-weight:700;padding:2px 7px;border-radius:6px;height:fit-content}
+.ic.good{background:rgba(10,172,35,.15);color:var(--good)} .ic.bad{background:rgba(235,98,99,.15);color:var(--bad)} .ic.idea{background:rgba(210,142,5,.15);color:var(--idea)}
+.empty{padding:30px;text-align:center;color:var(--text-secondary)}
+.scroll{overflow-x:auto}
+</style>
+</head>
+<body class="viz-root">
+<div class="wrap">
+ <header><h1>Дашборд каналов</h1><span class="muted" id="upd"></span></header>
+ <div class="tabs"><button class="tab on" data-t="gaming">🎮 Gaming</button><button class="tab" data-t="travel">🌴 Travel</button></div>
+ <div id="view"></div>
+</div>
+<script>
+const fmt = n => n == null ? "—" : n.toLocaleString("ru-RU");
+const css = v => getComputedStyle(document.body).getPropertyValue(v).trim();
+let charts = [];
+async function j(p){ const r = await fetch(p + "?t=" + Date.now()); if(!r.ok) throw 0; return r.json(); }
+function delta(hist, key, days){
+  const ds = Object.keys(hist).sort(); if (ds.length < 2) return null;
+  const last = ds[ds.length-1], target = new Date(new Date(last) - days*864e5).toISOString().slice(0,10);
+  const base = ds.filter(d => d <= target).pop() || ds[0];
+  if (base === last) return null;
+  return hist[last][key] - hist[base][key];
+}
+function dtxt(v){ if (v == null) return '<span class="muted">копится история</span>';
+  const c = v > 0 ? "up" : v < 0 ? "down" : "muted"; return `<span class="${c}">${v>0?"+":""}${fmt(v)}</span>`; }
+function vdelta(vh, id, days){ const h = vh[id]; if(!h) return null; return delta(Object.fromEntries(Object.entries(h).map(([d,n])=>[d,{v:n}])), "v", days); }
+function dur(s){ const m = Math.floor(s/60), x = s%60; return m ? `${m}:${String(x).padStart(2,"0")}` : `${x} с`; }
+
+async function renderGaming(){
+  const v = document.getElementById("view");
+  let data, vh, ins;
+  try { [data, vh, ins] = await Promise.all([j("data/gaming.json"), j("data/gaming_video_history.json").catch(()=>({})), j("data/insights.json").catch(()=>({}))]); }
+  catch(e){ v.innerHTML = '<div class="card empty">Данные ещё не собраны — первое обновление идёт.</div>'; return; }
+  document.getElementById("upd").textContent = "обновлено " + data.updated;
+  const ch = data.channels[0], h = ch.history, dates = Object.keys(h).sort();
+  const shorts = ch.items.filter(x=>x.short), longs = ch.items.filter(x=>!x.short);
+  const views30 = delta(h,"views",30), views7 = delta(h,"views",7);
+  v.innerHTML = `
+   <div class="chips"><span class="chip on">YouTube</span><span class="chip">TikTok — позже</span><span class="chip">Instagram — позже</span><span class="chip">VK Видео — позже</span><span class="chip">Twitch — позже</span></div>
+   <div class="chan"><img src="${ch.avatar}" alt=""><div><b>${ch.title}</b><div class="muted">YouTube · ${fmt(ch.videos)} видео</div></div></div>
+   <div class="grid kpis">
+    <div class="card kpi"><div class="muted">Подписчики</div><div class="v">${fmt(ch.subs)}</div><div class="d">за 7 дней: ${dtxt(delta(h,"subs",7))}</div></div>
+    <div class="card kpi"><div class="muted">Просмотры за 7 дней</div><div class="v">${views7==null?"—":fmt(views7)}</div><div class="d">${views7==null?'<span class="muted">копится история</span>':"за 30 дней: "+dtxt(views30)}</div></div>
+    <div class="card kpi"><div class="muted">Всего просмотров</div><div class="v">${fmt(ch.views)}</div><div class="d">за 30 дней: ${dtxt(views30)}</div></div>
+    <div class="card kpi"><div class="muted">Шортсы / длинные</div><div class="v">${shorts.length} / ${longs.length}</div><div class="d muted">шортс ≤ 3 мин</div></div>
+   </div>
+   <div class="grid two">
+    <div class="card"><h2>Просмотры по дням</h2><div class="chartbox"><canvas id="cViews"></canvas></div></div>
+    <div class="card"><h2>Подписчики</h2><div class="chartbox"><canvas id="cSubs"></canvas></div></div>
+   </div>
+   <div class="grid two">
+    <div class="card"><h2>Выводы и что улучшить</h2><div class="muted" style="margin-bottom:6px">${ins.updated?"обновлено "+ins.updated:""}</div>${(ins.gaming||[]).map(i=>`<div class="ins"><span class="ic ${i.type}">${{good:"РАБОТАЕТ",bad:"ПРОБЛЕМА",idea:"ИДЕЯ"}[i.type]}</span><div>${i.text}</div></div>`).join("") || '<div class="muted">пока нет</div>'}</div>
+    <div class="card"><h2>Топ-5 по просмотрам</h2><div class="chartbox"><canvas id="cTop"></canvas></div></div>
+   </div>
+   <div class="card" style="margin-top:12px"><h2>Все видео</h2><div class="scroll"><table>
+    <thead><tr><th></th><th>Видео</th><th>Тип</th><th>Дата</th><th class="n">Просмотры</th><th class="n">за 7 дн.</th><th class="n">Лайки</th><th class="n">Комм.</th></tr></thead>
+    <tbody>${[...ch.items].sort((a,b)=>b.published.localeCompare(a.published)).map(x=>`<tr>
+      <td><img class="thumb" src="${x.thumb}" alt="" loading="lazy"></td>
+      <td><a href="https://youtu.be/${x.id}" target="_blank" rel="noopener">${x.title}</a></td>
+      <td><span class="tag">${x.short?"шортс":"видео"} · ${dur(x.duration)}</span></td>
+      <td>${x.published}</td><td class="n">${fmt(x.views)}</td><td class="n">${dtxt(vdelta(vh,x.id,7))}</td>
+      <td class="n">${fmt(x.likes)}</td><td class="n">${fmt(x.comments)}</td></tr>`).join("")}</tbody></table></div></div>`;
+  charts.forEach(c=>c.destroy()); charts = [];
+  Chart.defaults.color = css("--text-secondary"); Chart.defaults.borderColor = css("--line");
+  const base = {responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},interaction:{mode:"index",intersect:false}};
+  const dv = dates.slice(1).map((d,i)=>({d, v: h[d].views - h[dates[i]].views}));
+  charts.push(new Chart(document.getElementById("cViews"),{type:"bar",
+    data:{labels:dv.map(x=>x.d.slice(5)),datasets:[{label:"Просмотры",data:dv.map(x=>x.v),backgroundColor:css("--series-1"),borderRadius:4,maxBarThickness:28}]},
+    options:{...base,scales:{y:{beginAtZero:true,grid:{color:css("--line")}},x:{grid:{display:false}}}}}));
+  charts.push(new Chart(document.getElementById("cSubs"),{type:"line",
+    data:{labels:dates.map(d=>d.slice(5)),datasets:[{label:"Подписчики",data:dates.map(d=>h[d].subs),borderColor:css("--series-2"),backgroundColor:css("--series-2"),borderWidth:2,pointRadius:4,tension:.25}]},
+    options:{...base,scales:{y:{grid:{color:css("--line")}},x:{grid:{display:false}}}}}));
+  const top = [...ch.items].sort((a,b)=>b.views-a.views).slice(0,5);
+  charts.push(new Chart(document.getElementById("cTop"),{type:"bar",
+    data:{labels:top.map(x=>x.title.length>32?x.title.slice(0,31)+"…":x.title),datasets:[{label:"Просмотры",data:top.map(x=>x.views),backgroundColor:css("--series-1"),borderRadius:4,maxBarThickness:22}]},
+    options:{...base,indexAxis:"y",scales:{x:{type:"logarithmic",grid:{color:css("--line")}},y:{grid:{display:false}}}}}));
+  if (dv.length === 0) document.getElementById("cViews").parentNode.insertAdjacentHTML("beforeend",'<div class="muted" style="position:absolute;inset:0;display:grid;place-items:center">график появится после 2-го дня сбора</div>');
+}
+function renderTravel(){
+  document.getElementById("view").innerHTML = '<div class="card empty">🌴 Travel (Salt9sky: YouTube, TikTok, Instagram, Дзен, VK, RuTube) — подключим следующим шагом.</div>';
+}
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b)); b.dataset.t==="gaming"?renderGaming():renderTravel();});
+renderGaming();
+</script>
+</body>
+</html>
