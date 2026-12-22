@@ -19,6 +19,22 @@ def iso_dur(s):
     d, h, mi, se = (int(x or 0) for x in m.groups())
     return d * 86400 + h * 3600 + mi * 60 + se
 
+IMG = os.path.join(DATA, "..", "img")
+
+def cache_img(url, name, refresh=False):
+    """Store the image next to the site: YouTube image hosts are not reachable for every viewer."""
+    path = os.path.join(IMG, name)
+    if url and (refresh or not os.path.exists(path)):
+        try:
+            os.makedirs(IMG, exist_ok=True)
+            with urllib.request.urlopen(url, timeout=30) as r:
+                body = r.read()
+            with open(path, "wb") as f:
+                f.write(body)
+        except OSError as e:
+            print("image skipped", name, e)
+    return "img/" + name if os.path.exists(path) else ""
+
 def load(name, default):
     p = os.path.join(DATA, name)
     return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else default
@@ -53,12 +69,15 @@ for tab, chans in CHANNELS.items():
                 s = v["statistics"]; dur = iso_dur(v["contentDetails"].get("duration"))
                 views = int(s.get("viewCount", 0))
                 vhist.setdefault(v["id"], {})[today] = views
-                vids.append({"id": v["id"], "title": v["snippet"]["title"],
+                thumb = v["snippet"]["thumbnails"].get("medium", {}).get("url", "")
+                fresh = v["snippet"]["publishedAt"][:10] >= (datetime.date.today() - datetime.timedelta(days=14)).isoformat()
+                vids.append({"id": v["id"], "thumb_local": cache_img(thumb, v["id"] + ".jpg", fresh), "title": v["snippet"]["title"],
                     "published": v["snippet"]["publishedAt"][:10],
-                    "thumb": v["snippet"]["thumbnails"].get("medium", {}).get("url", ""),
+                    "thumb": thumb,
                     "duration": dur, "short": dur <= 180,
                     "views": views, "likes": int(s.get("likeCount", 0)), "comments": int(s.get("commentCount", 0))})
         out["channels"].append({**ch, "title": c["snippet"]["title"],
+            "avatar_local": cache_img(c["snippet"]["thumbnails"].get("default", {}).get("url", ""), "avatar_" + tab + ".jpg", True),
             "avatar": c["snippet"]["thumbnails"].get("default", {}).get("url", ""),
             "subs": int(st.get("subscriberCount", 0)), "views": int(st.get("viewCount", 0)),
             "videos": int(st.get("videoCount", 0)), "history": hist[ch["id"]], "items": vids})
