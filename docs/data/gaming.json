@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 10:20 UTC",
+ "updated": "2026-12-24 10:35 UTC",
  "channels": [
   {
    "id": "UC_3WlMg9VGzFyfTkTaAJcxQ",
@@ -9,8 +9,8 @@
    "avatar_local": "img/avatar_gaming.jpg",
    "avatar": "https://yt3.ggpht.com/i-Fbdu6YmUXitw0kBoWzECyfP_aJCkuE4uqrw_vH9eg9Tr3_QtPcZR0tNmeVBxHePqpi0D96RQ=s88-c-k-c0x00ffffff-no-rj",
    "subs": 61,
-   "views": 85739,
-   "videos": 79,
+   "views": 87254,
+   "videos": 80,
    "history": {
     "2026-12-15": {
      "subs": 61,
@@ -56,9 +56,26 @@
      "subs": 61,
      "views": 85739,
      "videos": 79
+    },
+    "2026-12-24": {
+     "subs": 61,
+     "views": 87254,
+     "videos": 80
     }
    },
    "items": [
+    {
+     "id": "rOI-4GtJ-I4",
+     "thumb_local": "img/rOI-4GtJ-I4.jpg",
+     "title": "Nyx на 4-ке: 6 киллов к 20-й минуте и слив #shorts #dota2",
+     "published": "2026-12-23",
+     "thumb": "https://i.ytimg.com/vi/rOI-4GtJ-I4/mqdefault.jpg",
+     "duration": 43,
+     "short": true,
+     "views": 1422,
+     "likes": 7,
+     "comments": 4
+    },
     {
      "id": "YCZXCZ95iAg",
      "thumb_local": "img/YCZXCZ95iAg.jpg",
@@ -67,7 +84,7 @@
      "thumb": "https://i.ytimg.com/vi/YCZXCZ95iAg/mqdefault.jpg",
      "duration": 40,
      "short": true,
-     "views": 1325,
+     "views": 1494,
      "likes": 3,
      "comments": 0
     },
