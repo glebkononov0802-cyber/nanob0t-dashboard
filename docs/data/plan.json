@@ -30,9 +30,10 @@
   {
    "title": "Хотел выкинуть качка, вылетел сам",
    "game": "Самолёт",
-   "status": "ready",
+   "status": "scheduled",
    "date": "2026-12-27",
-   "note": "Нужна обложка"
+   "note": "В расписании на 18:00 МСК",
+   "url": "https://studio.youtube.com/video/hpv22Bb9vOI/edit"
   },
   {
    "title": "Daedalus на Легионке против Аганима",
@@ -45,16 +46,18 @@
   {
    "title": "Капитана сдуло, потом и меня",
    "game": "Самолёт",
-   "status": "ready",
+   "status": "scheduled",
    "date": "2026-12-28",
-   "note": "Нужна обложка"
+   "note": "В расписании на 18:00 МСК",
+   "url": "https://studio.youtube.com/video/57h7B-0htWw/edit"
   },
   {
    "title": "Я выпал ×7",
    "game": "Самолёт",
-   "status": "ready",
+   "status": "scheduled",
    "date": "2026-12-29",
-   "note": "Нужна обложка"
+   "note": "В расписании на 18:00 МСК",
+   "url": "https://studio.youtube.com/video/NLh9M9GwLfs/edit"
   },
   {
    "title": "Игра на Пудже",
@@ -83,9 +86,10 @@
   {
    "title": "Первый рейс: упали три раза",
    "game": "Самолёт",
-   "status": "ready",
-   "note": "Нужна обложка",
-   "date": "2026-12-30"
+   "status": "scheduled",
+   "note": "В расписании на 18:00 МСК",
+   "date": "2026-12-30",
+   "url": "https://studio.youtube.com/video/J_JULgpfYEk/edit"
   },
   {
    "title": "Старые шортсы за 14–19 декабря, 11 штук",
