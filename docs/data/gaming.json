@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 10:35 UTC",
+ "updated": "2026-12-25 10:44 UTC",
  "channels": [
   {
    "id": "UC_3WlMg9VGzFyfTkTaAJcxQ",
@@ -9,8 +9,8 @@
    "avatar_local": "img/avatar_gaming.jpg",
    "avatar": "https://yt3.ggpht.com/i-Fbdu6YmUXitw0kBoWzECyfP_aJCkuE4uqrw_vH9eg9Tr3_QtPcZR0tNmeVBxHePqpi0D96RQ=s88-c-k-c0x00ffffff-no-rj",
    "subs": 61,
-   "views": 87254,
-   "videos": 80,
+   "views": 87550,
+   "videos": 81,
    "history": {
     "2026-12-15": {
      "subs": 61,
@@ -61,9 +61,26 @@
      "subs": 61,
      "views": 87254,
      "videos": 80
+    },
+    "2026-12-25": {
+     "subs": 61,
+     "views": 87550,
+     "videos": 81
     }
    },
    "items": [
+    {
+     "id": "0Xgz0j2dkbM",
+     "thumb_local": "img/0Xgz0j2dkbM.jpg",
+     "title": "Убили Аганима в Балагане безумия на Легионке #shorts #dota2",
+     "published": "2026-12-24",
+     "thumb": "https://i.ytimg.com/vi/0Xgz0j2dkbM/mqdefault.jpg",
+     "duration": 19,
+     "short": true,
+     "views": 132,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "rOI-4GtJ-I4",
      "thumb_local": "img/rOI-4GtJ-I4.jpg",
@@ -72,9 +89,9 @@
      "thumb": "https://i.ytimg.com/vi/rOI-4GtJ-I4/mqdefault.jpg",
      "duration": 43,
      "short": true,
-     "views": 1422,
+     "views": 1516,
      "likes": 7,
-     "comments": 4
+     "comments": 5
     },
     {
      "id": "YCZXCZ95iAg",
@@ -84,7 +101,7 @@
      "thumb": "https://i.ytimg.com/vi/YCZXCZ95iAg/mqdefault.jpg",
      "duration": 40,
      "short": true,
-     "views": 1494,
+     "views": 1496,
      "likes": 3,
      "comments": 0
     },
@@ -756,7 +773,7 @@
      "thumb": "https://i.ytimg.com/vi/1EWTlAOF33k/mqdefault.jpg",
      "duration": 64,
      "short": true,
-     "views": 432,
+     "views": 433,
      "likes": 2,
      "comments": 0
     },
