@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 10:44 UTC",
+ "updated": "2026-12-26 10:14 UTC",
  "channels": [
   {
    "id": "UC_3WlMg9VGzFyfTkTaAJcxQ",
@@ -8,9 +8,9 @@
    "title": "Nanob0t",
    "avatar_local": "img/avatar_gaming.jpg",
    "avatar": "https://yt3.ggpht.com/i-Fbdu6YmUXitw0kBoWzECyfP_aJCkuE4uqrw_vH9eg9Tr3_QtPcZR0tNmeVBxHePqpi0D96RQ=s88-c-k-c0x00ffffff-no-rj",
-   "subs": 61,
-   "views": 87550,
-   "videos": 81,
+   "subs": 63,
+   "views": 88271,
+   "videos": 82,
    "history": {
     "2026-12-15": {
      "subs": 61,
@@ -66,9 +66,26 @@
      "subs": 61,
      "views": 87550,
      "videos": 81
+    },
+    "2026-12-26": {
+     "subs": 63,
+     "views": 88271,
+     "videos": 82
     }
    },
    "items": [
+    {
+     "id": "EAMmIjm-xAY",
+     "thumb_local": "img/EAMmIjm-xAY.jpg",
+     "title": "Daedalus на Легионке против Аганима: криты в Балагане #shorts #dota2",
+     "published": "2026-12-25",
+     "thumb": "https://i.ytimg.com/vi/EAMmIjm-xAY/mqdefault.jpg",
+     "duration": 37,
+     "short": true,
+     "views": 1272,
+     "likes": 5,
+     "comments": 0
+    },
     {
      "id": "0Xgz0j2dkbM",
      "thumb_local": "img/0Xgz0j2dkbM.jpg",
@@ -77,8 +94,8 @@
      "thumb": "https://i.ytimg.com/vi/0Xgz0j2dkbM/mqdefault.jpg",
      "duration": 19,
      "short": true,
-     "views": 132,
-     "likes": 0,
+     "views": 237,
+     "likes": 1,
      "comments": 0
     },
     {
@@ -89,8 +106,8 @@
      "thumb": "https://i.ytimg.com/vi/rOI-4GtJ-I4/mqdefault.jpg",
      "duration": 43,
      "short": true,
-     "views": 1516,
-     "likes": 7,
+     "views": 1551,
+     "likes": 8,
      "comments": 5
     },
     {
@@ -101,8 +118,8 @@
      "thumb": "https://i.ytimg.com/vi/YCZXCZ95iAg/mqdefault.jpg",
      "duration": 40,
      "short": true,
-     "views": 1496,
-     "likes": 3,
+     "views": 1439,
+     "likes": 4,
      "comments": 0
     },
     {
