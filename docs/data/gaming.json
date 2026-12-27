@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 10:14 UTC",
+ "updated": "2026-12-27 10:27 UTC",
  "channels": [
   {
    "id": "UC_3WlMg9VGzFyfTkTaAJcxQ",
@@ -9,8 +9,8 @@
    "avatar_local": "img/avatar_gaming.jpg",
    "avatar": "https://yt3.ggpht.com/i-Fbdu6YmUXitw0kBoWzECyfP_aJCkuE4uqrw_vH9eg9Tr3_QtPcZR0tNmeVBxHePqpi0D96RQ=s88-c-k-c0x00ffffff-no-rj",
    "subs": 63,
-   "views": 88271,
-   "videos": 82,
+   "views": 89681,
+   "videos": 83,
    "history": {
     "2026-12-15": {
      "subs": 61,
@@ -71,9 +71,26 @@
      "subs": 63,
      "views": 88271,
      "videos": 82
+    },
+    "2026-12-27": {
+     "subs": 63,
+     "views": 89681,
+     "videos": 83
     }
    },
    "items": [
+    {
+     "id": "_R-olzqVLMA",
+     "thumb_local": "img/_R-olzqVLMA.jpg",
+     "title": "Марси тиммейта: 1,3 млн урона в Балагане безумия #shorts #dota2",
+     "published": "2026-12-26",
+     "thumb": "https://i.ytimg.com/vi/_R-olzqVLMA/mqdefault.jpg",
+     "duration": 15,
+     "short": true,
+     "views": 642,
+     "likes": 3,
+     "comments": 0
+    },
     {
      "id": "EAMmIjm-xAY",
      "thumb_local": "img/EAMmIjm-xAY.jpg",
@@ -82,7 +99,7 @@
      "thumb": "https://i.ytimg.com/vi/EAMmIjm-xAY/mqdefault.jpg",
      "duration": 37,
      "short": true,
-     "views": 1272,
+     "views": 1731,
      "likes": 5,
      "comments": 0
     },
@@ -94,7 +111,7 @@
      "thumb": "https://i.ytimg.com/vi/0Xgz0j2dkbM/mqdefault.jpg",
      "duration": 19,
      "short": true,
-     "views": 237,
+     "views": 329,
      "likes": 1,
      "comments": 0
     },
@@ -106,9 +123,9 @@
      "thumb": "https://i.ytimg.com/vi/rOI-4GtJ-I4/mqdefault.jpg",
      "duration": 43,
      "short": true,
-     "views": 1551,
+     "views": 1583,
      "likes": 8,
-     "comments": 5
+     "comments": 6
     },
     {
      "id": "YCZXCZ95iAg",
@@ -118,7 +135,7 @@
      "thumb": "https://i.ytimg.com/vi/YCZXCZ95iAg/mqdefault.jpg",
      "duration": 40,
      "short": true,
-     "views": 1439,
+     "views": 1443,
      "likes": 4,
      "comments": 0
     },
@@ -310,7 +327,7 @@
      "thumb": "https://i.ytimg.com/vi/kchmcZ9sSAk/mqdefault.jpg",
      "duration": 681,
      "short": false,
-     "views": 442,
+     "views": 443,
      "likes": 7,
      "comments": 0
     },
@@ -790,7 +807,7 @@
      "thumb": "https://i.ytimg.com/vi/1EWTlAOF33k/mqdefault.jpg",
      "duration": 64,
      "short": true,
-     "views": 433,
+     "views": 434,
      "likes": 2,
      "comments": 0
     },
