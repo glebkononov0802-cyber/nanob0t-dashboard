@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 10:27 UTC",
+ "updated": "2026-12-28 11:46 UTC",
  "channels": [
   {
    "id": "UC_3WlMg9VGzFyfTkTaAJcxQ",
@@ -8,9 +8,9 @@
    "title": "Nanob0t",
    "avatar_local": "img/avatar_gaming.jpg",
    "avatar": "https://yt3.ggpht.com/i-Fbdu6YmUXitw0kBoWzECyfP_aJCkuE4uqrw_vH9eg9Tr3_QtPcZR0tNmeVBxHePqpi0D96RQ=s88-c-k-c0x00ffffff-no-rj",
-   "subs": 63,
-   "views": 89681,
-   "videos": 83,
+   "subs": 62,
+   "views": 90785,
+   "videos": 84,
    "history": {
     "2026-12-15": {
      "subs": 61,
@@ -76,9 +76,26 @@
      "subs": 63,
      "views": 89681,
      "videos": 83
+    },
+    "2026-12-28": {
+     "subs": 62,
+     "views": 90785,
+     "videos": 84
     }
    },
    "items": [
+    {
+     "id": "hpv22Bb9vOI",
+     "thumb_local": "img/hpv22Bb9vOI.jpg",
+     "title": "Хотел выкинуть качка, а вылетел сам 😂 #shorts #allpassengersbuckleup",
+     "published": "2026-12-27",
+     "thumb": "https://i.ytimg.com/vi/hpv22Bb9vOI/mqdefault.jpg",
+     "duration": 45,
+     "short": true,
+     "views": 15,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "_R-olzqVLMA",
      "thumb_local": "img/_R-olzqVLMA.jpg",
@@ -87,8 +104,8 @@
      "thumb": "https://i.ytimg.com/vi/_R-olzqVLMA/mqdefault.jpg",
      "duration": 15,
      "short": true,
-     "views": 642,
-     "likes": 3,
+     "views": 1227,
+     "likes": 6,
      "comments": 0
     },
     {
@@ -99,7 +116,7 @@
      "thumb": "https://i.ytimg.com/vi/EAMmIjm-xAY/mqdefault.jpg",
      "duration": 37,
      "short": true,
-     "views": 1731,
+     "views": 1769,
      "likes": 5,
      "comments": 0
     },
@@ -111,8 +128,8 @@
      "thumb": "https://i.ytimg.com/vi/0Xgz0j2dkbM/mqdefault.jpg",
      "duration": 19,
      "short": true,
-     "views": 329,
-     "likes": 1,
+     "views": 339,
+     "likes": 0,
      "comments": 0
     },
     {
@@ -123,8 +140,8 @@
      "thumb": "https://i.ytimg.com/vi/rOI-4GtJ-I4/mqdefault.jpg",
      "duration": 43,
      "short": true,
-     "views": 1583,
-     "likes": 8,
+     "views": 1595,
+     "likes": 7,
      "comments": 6
     },
     {
@@ -135,8 +152,8 @@
      "thumb": "https://i.ytimg.com/vi/YCZXCZ95iAg/mqdefault.jpg",
      "duration": 40,
      "short": true,
-     "views": 1443,
-     "likes": 4,
+     "views": 1445,
+     "likes": 3,
      "comments": 0
     },
     {
@@ -855,7 +872,7 @@
      "thumb": "https://i.ytimg.com/vi/8kkfy_q1Yrk/mqdefault.jpg",
      "duration": 76,
      "short": true,
-     "views": 3434,
+     "views": 3435,
      "likes": 63,
      "comments": 1
     },
