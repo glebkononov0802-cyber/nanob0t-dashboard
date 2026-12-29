@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 11:46 UTC",
+ "updated": "2026-12-29 11:15 UTC",
  "channels": [
   {
    "id": "UC_3WlMg9VGzFyfTkTaAJcxQ",
@@ -9,8 +9,8 @@
    "avatar_local": "img/avatar_gaming.jpg",
    "avatar": "https://yt3.ggpht.com/i-Fbdu6YmUXitw0kBoWzECyfP_aJCkuE4uqrw_vH9eg9Tr3_QtPcZR0tNmeVBxHePqpi0D96RQ=s88-c-k-c0x00ffffff-no-rj",
    "subs": 62,
-   "views": 90785,
-   "videos": 84,
+   "views": 90788,
+   "videos": 85,
    "history": {
     "2026-12-15": {
      "subs": 61,
@@ -81,9 +81,26 @@
      "subs": 62,
      "views": 90785,
      "videos": 84
+    },
+    "2026-12-29": {
+     "subs": 62,
+     "views": 90788,
+     "videos": 85
     }
    },
    "items": [
+    {
+     "id": "57h7B-0htWw",
+     "thumb_local": "img/57h7B-0htWw.jpg",
+     "title": "Капитана сдуло из самолёта 😂 #shorts #allpassengersbuckleup",
+     "published": "2026-12-28",
+     "thumb": "https://i.ytimg.com/vi/57h7B-0htWw/mqdefault.jpg",
+     "duration": 49,
+     "short": true,
+     "views": 124,
+     "likes": 2,
+     "comments": 0
+    },
     {
      "id": "hpv22Bb9vOI",
      "thumb_local": "img/hpv22Bb9vOI.jpg",
@@ -104,7 +121,7 @@
      "thumb": "https://i.ytimg.com/vi/_R-olzqVLMA/mqdefault.jpg",
      "duration": 15,
      "short": true,
-     "views": 1227,
+     "views": 1233,
      "likes": 6,
      "comments": 0
     },
@@ -116,7 +133,7 @@
      "thumb": "https://i.ytimg.com/vi/EAMmIjm-xAY/mqdefault.jpg",
      "duration": 37,
      "short": true,
-     "views": 1769,
+     "views": 1602,
      "likes": 5,
      "comments": 0
     },
@@ -128,7 +145,7 @@
      "thumb": "https://i.ytimg.com/vi/0Xgz0j2dkbM/mqdefault.jpg",
      "duration": 19,
      "short": true,
-     "views": 339,
+     "views": 340,
      "likes": 0,
      "comments": 0
     },
@@ -140,7 +157,7 @@
      "thumb": "https://i.ytimg.com/vi/rOI-4GtJ-I4/mqdefault.jpg",
      "duration": 43,
      "short": true,
-     "views": 1595,
+     "views": 1601,
      "likes": 7,
      "comments": 6
     },
