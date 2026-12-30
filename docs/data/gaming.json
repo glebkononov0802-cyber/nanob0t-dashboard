@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 11:15 UTC",
+ "updated": "2026-12-30 10:54 UTC",
  "channels": [
   {
    "id": "UC_3WlMg9VGzFyfTkTaAJcxQ",
@@ -9,8 +9,8 @@
    "avatar_local": "img/avatar_gaming.jpg",
    "avatar": "https://yt3.ggpht.com/i-Fbdu6YmUXitw0kBoWzECyfP_aJCkuE4uqrw_vH9eg9Tr3_QtPcZR0tNmeVBxHePqpi0D96RQ=s88-c-k-c0x00ffffff-no-rj",
    "subs": 62,
-   "views": 90788,
-   "videos": 85,
+   "views": 90832,
+   "videos": 86,
    "history": {
     "2026-12-15": {
      "subs": 61,
@@ -86,9 +86,26 @@
      "subs": 62,
      "views": 90788,
      "videos": 85
+    },
+    "2026-12-30": {
+     "subs": 62,
+     "views": 90832,
+     "videos": 86
     }
    },
    "items": [
+    {
+     "id": "NLh9M9GwLfs",
+     "thumb_local": "img/NLh9M9GwLfs.jpg",
+     "title": "Первый рейс… и последний? ✈️ #shorts #allpassengersbuckleup",
+     "published": "2026-12-29",
+     "thumb": "https://i.ytimg.com/vi/NLh9M9GwLfs/mqdefault.jpg",
+     "duration": 46,
+     "short": true,
+     "views": 23,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "57h7B-0htWw",
      "thumb_local": "img/57h7B-0htWw.jpg",
@@ -97,7 +114,7 @@
      "thumb": "https://i.ytimg.com/vi/57h7B-0htWw/mqdefault.jpg",
      "duration": 49,
      "short": true,
-     "views": 124,
+     "views": 137,
      "likes": 2,
      "comments": 0
     },
@@ -121,7 +138,7 @@
      "thumb": "https://i.ytimg.com/vi/_R-olzqVLMA/mqdefault.jpg",
      "duration": 15,
      "short": true,
-     "views": 1233,
+     "views": 1236,
      "likes": 6,
      "comments": 0
     },
@@ -133,7 +150,7 @@
      "thumb": "https://i.ytimg.com/vi/EAMmIjm-xAY/mqdefault.jpg",
      "duration": 37,
      "short": true,
-     "views": 1602,
+     "views": 1607,
      "likes": 5,
      "comments": 0
     },
@@ -145,7 +162,7 @@
      "thumb": "https://i.ytimg.com/vi/0Xgz0j2dkbM/mqdefault.jpg",
      "duration": 19,
      "short": true,
-     "views": 340,
+     "views": 343,
      "likes": 0,
      "comments": 0
     },
@@ -157,7 +174,7 @@
      "thumb": "https://i.ytimg.com/vi/rOI-4GtJ-I4/mqdefault.jpg",
      "duration": 43,
      "short": true,
-     "views": 1601,
+     "views": 1602,
      "likes": 7,
      "comments": 6
     },
@@ -841,7 +858,7 @@
      "thumb": "https://i.ytimg.com/vi/1EWTlAOF33k/mqdefault.jpg",
      "duration": 64,
      "short": true,
-     "views": 434,
+     "views": 435,
      "likes": 2,
      "comments": 0
     },
