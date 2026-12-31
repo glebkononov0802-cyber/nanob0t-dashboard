@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 10:54 UTC",
+ "updated": "2026-12-31 11:12 UTC",
  "channels": [
   {
    "id": "UC_3WlMg9VGzFyfTkTaAJcxQ",
@@ -9,8 +9,8 @@
    "avatar_local": "img/avatar_gaming.jpg",
    "avatar": "https://yt3.ggpht.com/i-Fbdu6YmUXitw0kBoWzECyfP_aJCkuE4uqrw_vH9eg9Tr3_QtPcZR0tNmeVBxHePqpi0D96RQ=s88-c-k-c0x00ffffff-no-rj",
    "subs": 62,
-   "views": 90832,
-   "videos": 86,
+   "views": 91044,
+   "videos": 87,
    "history": {
     "2026-12-15": {
      "subs": 61,
@@ -91,9 +91,26 @@
      "subs": 62,
      "views": 90832,
      "videos": 86
+    },
+    "2026-12-31": {
+     "subs": 62,
+     "views": 91044,
+     "videos": 87
     }
    },
    "items": [
+    {
+     "id": "J_JULgpfYEk",
+     "thumb_local": "img/J_JULgpfYEk.jpg",
+     "title": "Спасал пассажиров, а друг выкинул меня 😂 #shorts #allpassengersbuckleup",
+     "published": "2026-12-30",
+     "thumb": "https://i.ytimg.com/vi/J_JULgpfYEk/mqdefault.jpg",
+     "duration": 37,
+     "short": true,
+     "views": 184,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "NLh9M9GwLfs",
      "thumb_local": "img/NLh9M9GwLfs.jpg",
@@ -102,7 +119,7 @@
      "thumb": "https://i.ytimg.com/vi/NLh9M9GwLfs/mqdefault.jpg",
      "duration": 46,
      "short": true,
-     "views": 23,
+     "views": 22,
      "likes": 1,
      "comments": 0
     },
@@ -114,7 +131,7 @@
      "thumb": "https://i.ytimg.com/vi/57h7B-0htWw/mqdefault.jpg",
      "duration": 49,
      "short": true,
-     "views": 137,
+     "views": 140,
      "likes": 2,
      "comments": 0
     },
@@ -138,7 +155,7 @@
      "thumb": "https://i.ytimg.com/vi/_R-olzqVLMA/mqdefault.jpg",
      "duration": 15,
      "short": true,
-     "views": 1236,
+     "views": 1245,
      "likes": 6,
      "comments": 0
     },
@@ -150,7 +167,7 @@
      "thumb": "https://i.ytimg.com/vi/EAMmIjm-xAY/mqdefault.jpg",
      "duration": 37,
      "short": true,
-     "views": 1607,
+     "views": 1613,
      "likes": 5,
      "comments": 0
     },
@@ -162,7 +179,7 @@
      "thumb": "https://i.ytimg.com/vi/0Xgz0j2dkbM/mqdefault.jpg",
      "duration": 19,
      "short": true,
-     "views": 343,
+     "views": 346,
      "likes": 0,
      "comments": 0
     },
@@ -174,7 +191,7 @@
      "thumb": "https://i.ytimg.com/vi/rOI-4GtJ-I4/mqdefault.jpg",
      "duration": 43,
      "short": true,
-     "views": 1602,
+     "views": 1605,
      "likes": 7,
      "comments": 6
     },
@@ -354,7 +371,7 @@
      "thumb": "https://i.ytimg.com/vi/OzBFYHdz-Io/mqdefault.jpg",
      "duration": 1211,
      "short": false,
-     "views": 398,
+     "views": 400,
      "likes": 3,
      "comments": 0
     },
