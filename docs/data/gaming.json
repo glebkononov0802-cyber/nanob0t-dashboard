@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 11:12 UTC",
+ "updated": "2027-01-01 11:20 UTC",
  "channels": [
   {
    "id": "UC_3WlMg9VGzFyfTkTaAJcxQ",
@@ -9,7 +9,7 @@
    "avatar_local": "img/avatar_gaming.jpg",
    "avatar": "https://yt3.ggpht.com/i-Fbdu6YmUXitw0kBoWzECyfP_aJCkuE4uqrw_vH9eg9Tr3_QtPcZR0tNmeVBxHePqpi0D96RQ=s88-c-k-c0x00ffffff-no-rj",
    "subs": 62,
-   "views": 91044,
+   "views": 91072,
    "videos": 87,
    "history": {
     "2026-12-15": {
@@ -96,6 +96,11 @@
      "subs": 62,
      "views": 91044,
      "videos": 87
+    },
+    "2027-01-01": {
+     "subs": 62,
+     "views": 91072,
+     "videos": 87
     }
    },
    "items": [
@@ -107,7 +112,7 @@
      "thumb": "https://i.ytimg.com/vi/J_JULgpfYEk/mqdefault.jpg",
      "duration": 37,
      "short": true,
-     "views": 184,
+     "views": 189,
      "likes": 0,
      "comments": 0
     },
@@ -119,7 +124,7 @@
      "thumb": "https://i.ytimg.com/vi/NLh9M9GwLfs/mqdefault.jpg",
      "duration": 46,
      "short": true,
-     "views": 22,
+     "views": 23,
      "likes": 1,
      "comments": 0
     },
@@ -143,7 +148,7 @@
      "thumb": "https://i.ytimg.com/vi/hpv22Bb9vOI/mqdefault.jpg",
      "duration": 45,
      "short": true,
-     "views": 15,
+     "views": 17,
      "likes": 0,
      "comments": 0
     },
@@ -155,7 +160,7 @@
      "thumb": "https://i.ytimg.com/vi/_R-olzqVLMA/mqdefault.jpg",
      "duration": 15,
      "short": true,
-     "views": 1245,
+     "views": 1251,
      "likes": 6,
      "comments": 0
     },
@@ -167,7 +172,7 @@
      "thumb": "https://i.ytimg.com/vi/EAMmIjm-xAY/mqdefault.jpg",
      "duration": 37,
      "short": true,
-     "views": 1613,
+     "views": 1616,
      "likes": 5,
      "comments": 0
     },
@@ -179,7 +184,7 @@
      "thumb": "https://i.ytimg.com/vi/0Xgz0j2dkbM/mqdefault.jpg",
      "duration": 19,
      "short": true,
-     "views": 346,
+     "views": 348,
      "likes": 0,
      "comments": 0
     },
@@ -191,7 +196,7 @@
      "thumb": "https://i.ytimg.com/vi/rOI-4GtJ-I4/mqdefault.jpg",
      "duration": 43,
      "short": true,
-     "views": 1605,
+     "views": 1607,
      "likes": 7,
      "comments": 6
     },
@@ -395,7 +400,7 @@
      "thumb": "https://i.ytimg.com/vi/kchmcZ9sSAk/mqdefault.jpg",
      "duration": 681,
      "short": false,
-     "views": 443,
+     "views": 444,
      "likes": 7,
      "comments": 0
     },
