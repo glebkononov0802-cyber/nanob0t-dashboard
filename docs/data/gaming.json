@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 11:20 UTC",
+ "updated": "2027-01-02 10:32 UTC",
  "channels": [
   {
    "id": "UC_3WlMg9VGzFyfTkTaAJcxQ",
@@ -9,7 +9,7 @@
    "avatar_local": "img/avatar_gaming.jpg",
    "avatar": "https://yt3.ggpht.com/i-Fbdu6YmUXitw0kBoWzECyfP_aJCkuE4uqrw_vH9eg9Tr3_QtPcZR0tNmeVBxHePqpi0D96RQ=s88-c-k-c0x00ffffff-no-rj",
    "subs": 62,
-   "views": 91072,
+   "views": 91089,
    "videos": 87,
    "history": {
     "2026-12-15": {
@@ -101,6 +101,11 @@
      "subs": 62,
      "views": 91072,
      "videos": 87
+    },
+    "2027-01-02": {
+     "subs": 62,
+     "views": 91089,
+     "videos": 87
     }
    },
    "items": [
@@ -112,7 +117,7 @@
      "thumb": "https://i.ytimg.com/vi/J_JULgpfYEk/mqdefault.jpg",
      "duration": 37,
      "short": true,
-     "views": 189,
+     "views": 192,
      "likes": 0,
      "comments": 0
     },
@@ -160,7 +165,7 @@
      "thumb": "https://i.ytimg.com/vi/_R-olzqVLMA/mqdefault.jpg",
      "duration": 15,
      "short": true,
-     "views": 1251,
+     "views": 1258,
      "likes": 6,
      "comments": 0
     },
@@ -172,7 +177,7 @@
      "thumb": "https://i.ytimg.com/vi/EAMmIjm-xAY/mqdefault.jpg",
      "duration": 37,
      "short": true,
-     "views": 1616,
+     "views": 1618,
      "likes": 5,
      "comments": 0
     },
@@ -184,7 +189,7 @@
      "thumb": "https://i.ytimg.com/vi/0Xgz0j2dkbM/mqdefault.jpg",
      "duration": 19,
      "short": true,
-     "views": 348,
+     "views": 349,
      "likes": 0,
      "comments": 0
     },
